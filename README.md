@@ -1,2 +1,3 @@
-# gewinnkorb-weiterleitung-store
-Weiterleitung von gewinnkorb.store auf gewinnkorb.com
+# Weiterleitung gewinnkorb.store
+
+Leitet gewinnkorb.store auf https://gewinnkorb.com weiter (GitHub Pages).
